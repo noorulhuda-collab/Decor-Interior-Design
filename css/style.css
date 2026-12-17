@@ -107,3 +107,22 @@ footer {
     font-size: 0.9rem;
 }
 
+@media (max-width: 600px)  {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    main{
+        padding: 20px 14px;
+    }
+
+    .hero {
+        padding: 18px;
+    }
+
+    .hero h2 {
+        font-size: 1.4rem;
+    }
+}
+
