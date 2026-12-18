@@ -6,87 +6,138 @@
 
 body {
   font-family: "Segoe UI", Arial, sans-serif;
-  background-color: #f6f2eb;
+  background-color: #f5f0e8;
+  background-image: radial-gradient(#dfd6c7 0.75px, transparent 0.75px);
+  background-size: 22px 22px;
   color: #2b2622;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 header {
-  background: linear-gradient(135deg, #24332b, #364c40);
-  color: #f7f4ef;
-  padding: 18px 24px;
+  background: linear-gradient(135deg, #1f2e26 0%, #344b3e 100%);
+  color: #f7f3ec;
+  padding: 20px 28px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
-  box-shadow: 0 3px 12px rgba(36, 51, 43, 0.2);
+  gap: 14px;
+  border-bottom: 3px solid #c07a56;
+  box-shadow: 0 6px 20px rgba(31, 46, 38, 0.18);
 }
 
 header h1 {
-  font-size: 1.45rem;
-  letter-spacing: 0.3px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
 }
 
 nav {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
 nav a {
-  color: #f7f4ef;
+  color: #f7f3ec;
   text-decoration: none;
+  font-size: 0.94rem;
   font-weight: 500;
-  padding: 7px 12px;
-  border-radius: 6px;
-  transition: background-color 0.2s ease;
+  padding: 7px 14px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 nav a:hover {
-  background-color: rgba(247, 244, 239, 0.18);
+  background-color: rgba(247, 243, 236, 0.18);
+  transform: translateY(-1px);
 }
 
 main {
-  max-width: 1000px;
+  max-width: 1040px;
   margin: 0 auto;
-  padding: 32px 20px;
+  padding: 36px 20px;
 }
 
 .hero,
+.gallery,
 .team {
-  background-color: #ffffff;
-  padding: 28px;
-  border-radius: 12px;
-  box-shadow: 0 4px 16px rgba(43, 38, 34, 0.07);
+  background-color: rgba(255, 253, 249, 0.97);
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #e6ddd0;
+  border-top: 4px solid #c07a56;
+  box-shadow: 0 10px 28px rgba(43, 38, 34, 0.07);
   margin-bottom: 28px;
-  border-top: 4px solid #b86f4c;
 }
 
 .hero h2,
+.gallery h2,
 .team h2 {
-  color: #24332b;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1f2e26;
+  font-weight: 600;
   margin-bottom: 10px;
 }
 
 .hero h2 {
-  font-size: 1.8rem;
+  font-size: 1.95rem;
+  line-height: 1.25;
 }
 
+.gallery h2,
 .team h2 {
-  font-size: 1.4rem;
+  font-size: 1.45rem;
+  margin-bottom: 14px;
 }
 
 .hero p {
-  margin-bottom: 18px;
+  color: #4f4740;
+  margin-bottom: 20px;
 }
 
 .hero img {
   width: 100%;
-  max-height: 440px;
+  max-height: 450px;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: 12px;
   display: block;
+  box-shadow: 0 8px 22px rgba(31, 46, 38, 0.12);
+}
+
+/* Responsive multi-image gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.gallery-card {
+  background-color: #f6f1e9;
+  border: 1px solid #e4dacb;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(31, 46, 38, 0.12);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-card figcaption {
+  padding: 11px 14px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #24362c;
 }
 
 .team ul {
@@ -96,18 +147,18 @@ main {
 }
 
 .team li {
-  background-color: #f6f2eb;
-  padding: 11px 14px;
-  border-radius: 6px;
+  background-color: #f6f1e9;
+  padding: 12px 16px;
+  border-radius: 8px;
   border-left: 4px solid #2f463a;
 }
 
-/* Colorful tables on Packages page */
+/* Color-themed tables on Packages page */
 table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 16px;
-  border-radius: 10px;
+  border-radius: 12px;
   overflow: hidden;
   font-size: 0.95rem;
 }
@@ -115,12 +166,12 @@ table {
 th,
 td {
   border: 1px solid #e2d9cb;
-  padding: 12px 14px;
+  padding: 13px 15px;
   text-align: left;
 }
 
 thead th {
-  background-color: #2f463a;
+  background-color: #2b4236;
   color: #ffffff;
   font-weight: 600;
 }
@@ -142,38 +193,38 @@ tbody tr:nth-child(even) {
 }
 
 tbody tr:hover {
-  background-color: #e2ebe4;
+  background-color: #e0ebe2;
 }
 
-/* Soft tinted background and styled inputs on Book Consultation page */
+/* Soft botanical-sand background on Book Consultation page */
 body:has(#consultationForm) {
-  background: linear-gradient(160deg, #e7efe9 0%, #f6efe6 55%, #efe3d8 100%);
+  background: linear-gradient(155deg, #dfe9e2 0%, #f5ede3 52%, #eadbd0 100%);
   min-height: 100vh;
 }
 
 .hero:has(#consultationForm) {
   max-width: 640px;
   margin: 0 auto 28px;
-  background-color: rgba(255, 255, 255, 0.96);
-  border-top: 5px solid #2f463a;
+  background-color: rgba(255, 253, 249, 0.96);
+  border-top: 5px solid #2b4236;
 }
 
 #consultationForm label {
-  color: #24332b;
-  font-size: 0.95rem;
+  color: #1f2e26;
+  font-size: 0.94rem;
 }
 
 #consultationForm input,
 #consultationForm select,
 #consultationForm textarea {
   width: 100%;
-  padding: 10px 12px;
+  padding: 11px 13px;
   margin-top: 6px;
   border: 1px solid #c6bfb4;
   border-radius: 8px;
   font-family: inherit;
   font-size: 0.95rem;
-  background-color: #faf8f5;
+  background-color: #faf7f2;
   color: #2b2622;
 }
 
@@ -181,25 +232,26 @@ body:has(#consultationForm) {
 #consultationForm select:focus,
 #consultationForm textarea:focus {
   outline: none;
-  border-color: #2f463a;
+  border-color: #2b4236;
   background-color: #ffffff;
 }
 
 #consultationForm button {
-  margin-top: 8px;
-  padding: 12px 24px;
-  background-color: #b86f4c;
+  margin-top: 10px;
+  padding: 12px 26px;
+  background: linear-gradient(135deg, #c07a56, #9e5939);
   color: #ffffff;
   border: none;
-  border-radius: 8px;
+  border-radius: 999px;
   font-size: 0.98rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  transition: transform 0.18s ease, opacity 0.18s ease;
 }
 
 #consultationForm button:hover {
-  background-color: #965638;
+  transform: translateY(-1px);
+  opacity: 0.94;
 }
 
 #formMessage {
@@ -209,8 +261,8 @@ body:has(#consultationForm) {
 
 footer {
   text-align: center;
-  padding: 20px;
-  margin-top: 24px;
+  padding: 22px;
+  margin-top: 16px;
   color: #5c544d;
   font-size: 0.9rem;
 }
@@ -226,12 +278,13 @@ footer {
   }
 
   .hero,
+  .gallery,
   .team {
-    padding: 18px;
+    padding: 20px;
   }
 
   .hero h2 {
-    font-size: 1.4rem;
+    font-size: 1.5rem;
   }
 
   table {
