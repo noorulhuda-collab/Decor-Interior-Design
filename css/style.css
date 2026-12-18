@@ -166,7 +166,8 @@ main {
   border-left: 4px solid #d4af37;
 }
 
-/* Aesthetic emerald & bronze tables on Packages page */
+
+/* Burnished gold & smoked burgundy tables on Packages page */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -178,51 +179,52 @@ table {
 
 th,
 td {
-  border: 1px solid rgba(212, 175, 55, 0.2);
+  border: 1px solid rgba(212, 175, 55, 0.22);
   padding: 13px 15px;
   text-align: left;
   color: #efeae0;
 }
 
 thead th {
-  background: linear-gradient(135deg, #164e45, #216e61);
-  color: #f9ebc4;
+  background: linear-gradient(135deg, #8c6a1c, #c49a38);
+  color: #0b0c0f;
   font-weight: 700;
   letter-spacing: 0.3px;
 }
 
 .team thead th {
-  background: linear-gradient(135deg, #6b3d22, #9c5b33);
+  background: linear-gradient(135deg, #5a2330, #843647);
+  color: #f9ebc4;
 }
 
 tbody tr:nth-child(odd) {
-  background-color: #14171e;
+  background-color: #14161c;
 }
 
 tbody tr:nth-child(even) {
-  background-color: #192b29;
+  background-color: #221d14;
 }
 
 .team tbody tr:nth-child(even) {
-  background-color: #2b1f19;
+  background-color: #25171c;
 }
 
 tbody tr:hover {
-  background-color: #263634;
+  background-color: #2f281b;
 }
 
-/* Smoked-gold & teal backdrop on Book Consultation page */
+/* Smoked champagne & velvet backdrop on Book Consultation page */
 body:has(#consultationForm) {
   background:
     radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.22), transparent 45%),
-    radial-gradient(circle at 80% 75%, rgba(33, 110, 97, 0.28), transparent 48%),
-    linear-gradient(155deg, #07080a 0%, #14161c 55%, #0c0e12 100%);
+    radial-gradient(circle at 80% 75%, rgba(132, 54, 71, 0.24), transparent 48%),
+    linear-gradient(155deg, #07080a 0%, #151419 55%, #0c0c10 100%);
 }
 
 .hero:has(#consultationForm) {
   max-width: 640px;
   margin: 0 auto 28px;
-  border-top: 4px solid #216e61;
+  border-top: 4px solid #d4af37;
 }
 
 #consultationForm label {
