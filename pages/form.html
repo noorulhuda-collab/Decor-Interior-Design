@@ -21,6 +21,41 @@
     <section class="hero">
       <h2>Book a Design Consultation</h2>
       <p>Share your room details and preferred budget with us.</p>
+        <form id="consultationForm" novalidate>
+      <p>
+        <label for="fullName"><strong>Full Name:</strong></label><br>
+        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+      </p>
+
+      <p>
+        <label for="email"><strong>Email Address:</strong></label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </p>
+
+      <p>
+        <label for="roomType"><strong>Room Type:</strong></label><br>
+        <select id="roomType" name="roomType" required>
+          <option value="">-- Select a room --</option>
+          <option value="Living Room">Living Room</option>
+          <option value="Bedroom">Bedroom</option>
+          <option value="Kitchen">Kitchen</option>
+          <option value="Full Home">Full Home</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="budget"><strong>Estimated Budget (PKR):</strong></label><br>
+        <input type="number" id="budget" name="budget" placeholder="e.g. 150000">
+      </p>
+
+      <p>
+        <label for="details"><strong>Additional Details:</strong></label><br>
+        <textarea id="details" name="details" rows="4" placeholder="Tell us about your preferred style"></textarea>
+      </p>
+
+      <button type="submit">Submit Request</button>
+      <p id="formMessage"></p>
+    </form>
     </section>
   </main>
 
