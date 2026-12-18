@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -5,32 +6,36 @@
 }
 
 body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background-color: #f5f0e8;
-  background-image: radial-gradient(#dfd6c7 0.75px, transparent 0.75px);
-  background-size: 22px 22px;
-  color: #2b2622;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  background-color: #0b0c0f;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(212, 175, 55, 0.14), transparent 42%),
+    radial-gradient(circle at 85% 80%, rgba(45, 118, 108, 0.16), transparent 45%),
+    linear-gradient(160deg, #090a0d 0%, #14171d 55%, #0d0f13 100%);
+  color: #ece7dc;
   line-height: 1.65;
+  min-height: 100vh;
 }
 
 header {
-  background: linear-gradient(135deg, #1f2e26 0%, #344b3e 100%);
-  color: #f7f3ec;
+  background: linear-gradient(135deg, #050507 0%, #1d2028 52%, #0c0d11 100%);
+  color: #f6e7c1;
   padding: 20px 28px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 14px;
-  border-bottom: 3px solid #c07a56;
-  box-shadow: 0 6px 20px rgba(31, 46, 38, 0.18);
+  border-bottom: 2px solid #d4af37;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.65);
 }
 
 header h1 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.55rem;
-  font-weight: 600;
-  letter-spacing: 0.4px;
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #f3d98b;
 }
 
 nav {
@@ -40,17 +45,20 @@ nav {
 }
 
 nav a {
-  color: #f7f3ec;
+  color: #ece7dc;
   text-decoration: none;
   font-size: 0.94rem;
-  font-weight: 500;
+  font-weight: 600;
+  letter-spacing: 0.3px;
   padding: 7px 14px;
   border-radius: 999px;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 nav a:hover {
-  background-color: rgba(247, 243, 236, 0.18);
+  background-color: #d4af37;
+  color: #0b0c0f;
   transform: translateY(-1px);
 }
 
@@ -63,37 +71,40 @@ main {
 .hero,
 .gallery,
 .team {
-  background-color: rgba(255, 253, 249, 0.97);
+  background: linear-gradient(145deg, rgba(28, 31, 39, 0.95), rgba(15, 17, 22, 0.97));
   padding: 30px;
   border-radius: 16px;
-  border: 1px solid #e6ddd0;
-  border-top: 4px solid #c07a56;
-  box-shadow: 0 10px 28px rgba(43, 38, 34, 0.07);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-top: 3px solid #d4af37;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 14px 34px rgba(0, 0, 0, 0.55);
   margin-bottom: 28px;
 }
 
 .hero h2,
 .gallery h2,
 .team h2 {
-  font-family: Georgia, "Times New Roman", serif;
-  color: #1f2e26;
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  color: #f3d98b;
   font-weight: 600;
+  letter-spacing: 0.4px;
   margin-bottom: 10px;
 }
 
 .hero h2 {
-  font-size: 1.95rem;
+  font-size: 2rem;
   line-height: 1.25;
 }
 
 .gallery h2,
 .team h2 {
-  font-size: 1.45rem;
+  font-size: 1.48rem;
   margin-bottom: 14px;
 }
 
 .hero p {
-  color: #4f4740;
+  color: #cfc8ba;
   margin-bottom: 20px;
 }
 
@@ -102,11 +113,12 @@ main {
   max-height: 450px;
   object-fit: cover;
   border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.32);
   display: block;
-  box-shadow: 0 8px 22px rgba(31, 46, 38, 0.12);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
 }
 
-/* Responsive multi-image gallery */
+/* Gallery cards */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -114,8 +126,8 @@ main {
 }
 
 .gallery-card {
-  background-color: #f6f1e9;
-  border: 1px solid #e4dacb;
+  background: linear-gradient(160deg, #1b1e26, #111318);
+  border: 1px solid rgba(212, 175, 55, 0.26);
   border-radius: 12px;
   overflow: hidden;
   transition: transform 0.22s ease, box-shadow 0.22s ease;
@@ -123,7 +135,7 @@ main {
 
 .gallery-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 20px rgba(31, 46, 38, 0.12);
+  box-shadow: 0 12px 26px rgba(212, 175, 55, 0.16);
 }
 
 .gallery-card img {
@@ -135,9 +147,9 @@ main {
 
 .gallery-card figcaption {
   padding: 11px 14px;
-  font-size: 0.92rem;
+  font-size: 0.93rem;
   font-weight: 600;
-  color: #24362c;
+  color: #f3d98b;
 }
 
 .team ul {
@@ -147,13 +159,14 @@ main {
 }
 
 .team li {
-  background-color: #f6f1e9;
+  background-color: #181b22;
+  color: #ece7dc;
   padding: 12px 16px;
   border-radius: 8px;
-  border-left: 4px solid #2f463a;
+  border-left: 4px solid #d4af37;
 }
 
-/* Color-themed tables on Packages page */
+/* Aesthetic emerald & bronze tables on Packages page */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -165,52 +178,55 @@ table {
 
 th,
 td {
-  border: 1px solid #e2d9cb;
+  border: 1px solid rgba(212, 175, 55, 0.2);
   padding: 13px 15px;
   text-align: left;
+  color: #efeae0;
 }
 
 thead th {
-  background-color: #2b4236;
-  color: #ffffff;
-  font-weight: 600;
+  background: linear-gradient(135deg, #164e45, #216e61);
+  color: #f9ebc4;
+  font-weight: 700;
+  letter-spacing: 0.3px;
 }
 
 .team thead th {
-  background-color: #9e5939;
+  background: linear-gradient(135deg, #6b3d22, #9c5b33);
 }
 
 tbody tr:nth-child(odd) {
-  background-color: #fffdf9;
+  background-color: #14171e;
 }
 
 tbody tr:nth-child(even) {
-  background-color: #edf3ee;
+  background-color: #192b29;
 }
 
 .team tbody tr:nth-child(even) {
-  background-color: #f9efe9;
+  background-color: #2b1f19;
 }
 
 tbody tr:hover {
-  background-color: #e0ebe2;
+  background-color: #263634;
 }
 
-/* Soft botanical-sand background on Book Consultation page */
+/* Smoked-gold & teal backdrop on Book Consultation page */
 body:has(#consultationForm) {
-  background: linear-gradient(155deg, #dfe9e2 0%, #f5ede3 52%, #eadbd0 100%);
-  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.22), transparent 45%),
+    radial-gradient(circle at 80% 75%, rgba(33, 110, 97, 0.28), transparent 48%),
+    linear-gradient(155deg, #07080a 0%, #14161c 55%, #0c0e12 100%);
 }
 
 .hero:has(#consultationForm) {
   max-width: 640px;
   margin: 0 auto 28px;
-  background-color: rgba(255, 253, 249, 0.96);
-  border-top: 5px solid #2b4236;
+  border-top: 4px solid #216e61;
 }
 
 #consultationForm label {
-  color: #1f2e26;
+  color: #f3d98b;
   font-size: 0.94rem;
 }
 
@@ -220,51 +236,59 @@ body:has(#consultationForm) {
   width: 100%;
   padding: 11px 13px;
   margin-top: 6px;
-  border: 1px solid #c6bfb4;
+  border: 1px solid rgba(212, 175, 55, 0.35);
   border-radius: 8px;
   font-family: inherit;
   font-size: 0.95rem;
-  background-color: #faf7f2;
-  color: #2b2622;
+  background-color: #0e1015;
+  color: #f3efe6;
 }
 
 #consultationForm input:focus,
 #consultationForm select:focus,
 #consultationForm textarea:focus {
   outline: none;
-  border-color: #2b4236;
-  background-color: #ffffff;
+  border-color: #d4af37;
+  background-color: #151820;
 }
 
 #consultationForm button {
   margin-top: 10px;
   padding: 12px 26px;
-  background: linear-gradient(135deg, #c07a56, #9e5939);
-  color: #ffffff;
+  background: linear-gradient(135deg, #e5c465, #b88a28);
+  color: #0b0c0f;
   border: none;
   border-radius: 999px;
   font-size: 0.98rem;
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
   transition: transform 0.18s ease, opacity 0.18s ease;
 }
 
 #consultationForm button:hover {
   transform: translateY(-1px);
-  opacity: 0.94;
+  opacity: 0.92;
 }
 
 #formMessage {
   margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #f4efe4;
   font-weight: 600;
+}
+
+#formMessage:empty {
+  display: none;
 }
 
 footer {
   text-align: center;
   padding: 22px;
   margin-top: 16px;
-  color: #5c544d;
+  color: #a69f91;
   font-size: 0.9rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.16);
 }
 
 @media (max-width: 600px) {
@@ -284,7 +308,7 @@ footer {
   }
 
   .hero h2 {
-    font-size: 1.5rem;
+    font-size: 1.55rem;
   }
 
   table {
