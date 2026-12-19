@@ -1,4 +1,4 @@
-# Decor Interior Design
+# Decor Interior Design Website
 
 A multi-page interior design website built with HTML, CSS, and JavaScript for the EE-109203 Applications of ICT semester project (Fall 2026).
 
