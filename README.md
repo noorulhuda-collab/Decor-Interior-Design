@@ -4,7 +4,7 @@ A multi-page interior design website built with HTML, CSS, and JavaScript for th
 
 ## Group Members
 * Noor ul Huda (`noorulhuda-collab`) - Group Leader
-* Member 2 Muhammad Bin Kashif (`momutaro801`)
+* Muhammad Bin Kashif (`momutaro801`)
 * Musfirah Maryum (`musfirahabid15-boop`)
 
 ## Project Description
@@ -15,5 +15,9 @@ Decor Interior Design presents residential interior design services through a cl
 * Packages (`pages/table.html`)
 * Book Consultation (`pages/form.html`)
 * About Us (`pages/about.html`)
+
+## Project Board Link
+https://github.com/users/noorulhuda-collab/projects/2
+
 ## Live Website
 https://noorulhuda-collab.github.io/Decor-Interior-Design/
